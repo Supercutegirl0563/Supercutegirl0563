@@ -38,6 +38,22 @@ I'm a developer passionate about technology, software development, and building 
 
 ---
 
+## 🏆 Certifications & Achievements
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/c5de8027-2229-4110-9160-ad4ecdd563d8/public_url">
+  <img src="https://images.credly.com/size/150x150/images/c5de8027-2229-4110-9160-ad4ecdd563d8/image.png" alt="Swift Badge" width="150"/>
+</a>
+
+**Swift Certified Badge**
+
+*Click the badge to view my credential on Credly.*
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 Here are some of the projects I'm developing and experimenting with.
